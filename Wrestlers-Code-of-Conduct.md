@@ -1,24 +1,27 @@
-Winning is the goal, but Wrestling is the journey.
+# KS Wrestling Center 
+## Code of Conduct
 
+### Winning may be the goal, but Wrestling is the journey.
 
-Chapter 1 Choosing to Wrestle
-Chapter 2 Understanding Toughness
-Chapter 3 Building Confidence
-Chapter 4 Dedicating and Committing to Goals
-Chapter 5 Gaining Desire and Discipline
-Chapter 6 Adding Intensity and Effort
-Chapter 7 Achieving the Right Mindset
-Chapter 8 Getting in the Zone
-Chapter 9 Paying the Price
-Chapter 10 Dealing With Adversity
-Part II The Essence of Wrestling Tough
-Chapter 11 The Link Between Mental and Physical Toughness
-Chapter 12 The Art of Preparation
-Chapter 13 The Spirit for Competition
-Chapter 14 The Roles of Underdog and Favorite
-Chapter 15 The Will to Win
-Chapter 16 The Power of Heart
-Chapter 17 The Attacking Mindset
-Chapter 18 The Ultimate Mental Wrestler
-Chapter 19 The Balance Between Wrestling and Life
-Chapter 20 The Enduring Lessons of Wrestling
+Here at the KS Wrestling Center, we love to prioritize the journey. With that being said please understand our philosophies and embrace them to the best of your abilities.
+
+---
+
+### 1. Never ridicule someone for losing. 
+- _Understand that stepping on the mat takes courage._
+
+### 2. Wrestle as hard as you want WITHIN the rules.
+- _Throwing hands/cheap-shots, disrespects the sanctity of the sport, don't do that._ 
+- _It makes you look weak, like child throwing tantrum._
+
+### 3. The reason you lost was your own fault.
+- _No one enjoys listening to how the ref screwed you._
+- _If you blame your coach, then you're worse than the guy who blames the ref._
+
+### 4. Always shake hands before & after the match.
+- _It's a sign of respect among wrestlers._
+- _Each of you are putting your something on the line and that means something._
+
+### 5. Respect the facilities.
+- _We want to provide the best experience for everyone involved._
+- _Throwing tantrums and destroying property will not be allowed._
