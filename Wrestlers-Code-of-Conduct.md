@@ -1,5 +1,5 @@
 # KS Wrestling Center 
-## Code of Conduct
+## Wrestlers Code of Conduct
 
 ### Winning may be the goal, but Wrestling is the journey.
 
