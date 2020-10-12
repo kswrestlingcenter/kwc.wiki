@@ -48,6 +48,8 @@
 | New Shares on Page posts           | off    |
 
 Alert Methods for notifications:
-- Messenger : on
-- Email     : off
-- Text      : off
+| Method    |Status|
+|:---------:|:----:|
+| Messenger | on   |
+| Email     | off  |
+| Text      | off  |
