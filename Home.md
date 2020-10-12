@@ -2,4 +2,4 @@
 
 ### Facebook Settings--> https://github.com/AldonIsenberg11/kwc/wiki/Facebook-Settings
 
-##### Code of Conduct--> https://github.com/AldonIsenberg11/kwc/wiki/Code-of-Conduct
+### Wrestlers Code of Conduct--> https://github.com/AldonIsenberg11/kwc/wiki/Wrestlers-Code-of-Conduct
