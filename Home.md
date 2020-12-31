@@ -16,7 +16,7 @@
 | Service  | Price  | Description                             |
 |:--------:|:-------|:----------------------------------------|
 | DNSimple | $10/mo | For DNS hosting (kswrestlingcenter.com) |
-| Vercel   | $20/mo | For WebApp hosting                      |
+| Heroku   |~$20/mo | Will vary as we scale.                  |
 
 
 ## Facebook Settings:
@@ -26,3 +26,9 @@
 
 ### Pages:
 - [Wrestlers Code of Conduct](https://github.com/AldonIsenberg11/kwc/wiki/Wrestlers-Code-of-Conduct)
+
+### Helpful Links:
+
+- [Adding SSL cert](https://dnsimple.com/a/116176/domains/kswrestlingcenter.com/certificates/413761/installation)
+  - Download cert bundle and private key for Heroku configurations from DNSimple (use Let's Encrypt).
+  - Login to Heroku and make sure you are on a paid Dyno, select Manual enter. Drag and Drop the cert bundle and the private key.
