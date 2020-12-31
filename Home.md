@@ -19,9 +19,10 @@
 | Vercel   | $20/mo | For WebApp hosting                      |
 
 
+## Facebook Settings:
+- [Facebook - Settings Page](https://www.facebook.com/ksWrestlingCenter/settings/?tab=settings)
+
+- [Facebook - Advanced Messaging](https://www.facebook.com/ksWrestlingCenter/settings/?tab=messenger_platform)
 
 ### Pages:
-
-- [Facebook Settings](https://github.com/AldonIsenberg11/kwc/wiki/Facebook-Settings)
-
 - [Wrestlers Code of Conduct](https://github.com/AldonIsenberg11/kwc/wiki/Wrestlers-Code-of-Conduct)
