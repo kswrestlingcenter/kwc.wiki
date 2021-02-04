@@ -15,7 +15,7 @@
 
 | Service  | Price  | Description                             |
 |:--------:|:-------|:----------------------------------------|
-| DNSimple | $10/mo | For DNS hosting (kswrestlingcenter.com) |
+| DNSimple | $30/mo | For DNS hosting (kswrestlingcenter.com) |
 | Heroku   |~$20/mo | Will vary as we scale.                  |
 
 
